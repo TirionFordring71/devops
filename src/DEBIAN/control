@@ -1,0 +1,8 @@
+Package: skillbox-ca-automation
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: all
+Depends: easy-rsa
+Maintainer: Arthur Guldan <mabelod@bk.ru>
+Description: Automation package for deploying Design Studio CA using Easy-RSA
