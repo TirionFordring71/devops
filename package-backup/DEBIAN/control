@@ -1,0 +1,9 @@
+Package: skillbox-backup-system
+Version: 1.0-1
+Section: utils
+Priority: optional
+Architecture: all
+Depends: bash, cron, tar, rclone
+Maintainer: Artur aNOOBis <mabelod@bk.ru>
+Description: Centralized backup automation system for Skillbox infrastructure.
+
