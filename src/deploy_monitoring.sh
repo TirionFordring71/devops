@@ -71,9 +71,11 @@ WantedBy=multi-user.target
 EOF
 
 echo "=== [5/5] Перемещение конфигурационных файлов из репозитория ==="
-# Копируем конфиги, если скрипт запущен из корня репозитория
-if [ -f "./alert_rules.yml" ]; then
-    sudo cp ./alert_rules.yml /etc/prometheus/
+# Определяем директорию, где лежит сам скрипт
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+if [ -f "${SCRIPT_DIR}/alert_rules.yml" ]; then
+    sudo cp "${SCRIPT_DIR}/alert_rules.yml" /etc/prometheus/
     sudo chown prometheus:prometheus /etc/prometheus/alert_rules.yml
 fi
 
